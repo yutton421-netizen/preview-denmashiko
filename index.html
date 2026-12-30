@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DEN Mashiko｜益子の古民家の宿</title>
+<meta name="description" content="DEN Mashikoは、栃木県芳賀郡益子町の本沼にある古民家の宿です。築約100年の家に、1人1泊16,000円、最大9名まで泊まれます。家族やグループでの益子の旅に。ご予約・お問い合わせは、お電話（090-6490-3860）で承ります。">
+<meta name="theme-color" content="#1b2621">
+<meta property="og:title" content="DEN Mashiko｜益子の古民家の宿">
+<meta property="og:description" content="益子の一夜を、築約100年の家で。1人1泊16,000円、最大9名。ご予約はお電話で。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;w=1600&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231b2621'/%3E%3Ctext x='32' y='46' font-family='serif' font-size='40' fill='%23ffffff' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho:wght@500&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "DEN Mashiko",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "栃木県",
+    "addressLocality": "芳賀郡益子町",
+    "streetAddress": "大字本沼301-1"
+  },
+  "telephone": "090-6490-3860"
+}
+</script>
+<script>document.documentElement.classList.add("js");</script>
+<style>
+/* ---------- 変数 ---------- */
+:root {
+  /* 色: 杉山の深緑（基調）・水面の靄（淡色）・柿釉の赤茶（CTAのみ） */
+  --color-forest: #1b2621;
+  --color-mist: #e6ebe7;
+  --color-cta: #9a451f;
+  --color-cta-hover: #82381a;
+  --color-text-sub: #4b5a52;
+  --color-on-dark: #ffffff;
+  --color-on-dark-sub: #c5d0c9;
+  --line-on-light: rgba(27, 38, 33, .28);
+  --line-on-dark: rgba(255, 255, 255, .26);
+
+  --font-heading: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+
+  --fs-xxl: 45px;
+  --fs-xl: 32px;
+  --fs-l: 26px;
+  --fs-m: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 40px;
+  --sp-5: 64px;
+  --sp-6: 96px;
+  --sp-7: 120px;
+
+  --gutter: 20px;
+  --container: 1100px;
+  --radius: 2px;
+  --bar-height: 56px;
+  --photo-tone: saturate(.86) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root {
+    --fs-xxl: 56px;
+    --fs-xl: 40px;
+    --fs-l: 32px;
+    --fs-m: 24px;
+    --gutter: 40px;
+  }
+}
+
+/* ---------- 土台 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding-bottom: calc(var(--bar-height) + env(safe-area-inset-bottom));
+  background: var(--color-forest);
+  color: var(--color-forest);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.8;
+}
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+p { text-wrap: pretty; }
+h1, h2, h3 { font-family: var(--font-heading); font-weight: 500; line-height: 1.4; letter-spacing: .08em; }
+img { display: block; width: 100%; height: auto; background: #33423a; filter: var(--photo-tone); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.phrase { display: inline-block; }
+.container { width: 100%; max-width: calc(var(--container) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+
+/* ---------- 共通部品 ---------- */
+.section { padding-block: var(--sp-6); }
+.section--light { background: var(--color-mist); }
+.section--dark { background: var(--color-forest); color: var(--color-on-dark); }
+.sub-label { font-family: var(--font-heading); font-size: 14px; line-height: 1.4; letter-spacing: .16em; color: var(--color-text-sub); margin-bottom: var(--sp-2); }
+.section--dark .sub-label { color: var(--color-on-dark-sub); }
+.section-title { font-size: var(--fs-l); }
+.photo-note { font-size: var(--fs-note); color: var(--color-on-dark-sub); }
+
+.call-button {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 72px; padding: 12px 40px;
+  background: var(--color-cta); color: #fff;
+  border-radius: var(--radius);
+  text-decoration: none; text-align: center;
+  transition: background-color .2s;
+}
+.call-button:hover { background: var(--color-cta-hover); }
+.call-button__label { font-weight: 500; line-height: 1.5; letter-spacing: .04em; }
+.call-button__number { font-family: var(--font-heading); font-size: 18px; line-height: 1.4; letter-spacing: .08em; }
+
+/* ---------- ヘッダー ---------- */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--color-on-dark); }
+.site-header__inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+.site-header__name { font-family: var(--font-heading); font-size: 18px; letter-spacing: .1em; }
+.site-header__call {
+  display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--sp-2);
+  border: 1px solid rgba(255, 255, 255, .7); border-radius: var(--radius);
+  font-size: 14px; text-decoration: none;
+}
+.site-header__call:hover { background: rgba(255, 255, 255, .16); }
+
+/* ---------- ファーストビュー ---------- */
+.hero {
+  position: relative; display: flex; flex-direction: column; justify-content: flex-end;
+  min-height: max(100vh, 620px); min-height: max(100svh, 620px);
+  overflow: hidden; color: var(--color-on-dark); background: #33423a;
+}
+.hero__photo { position: absolute; inset: 0; }
+.hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 50%; transform-origin: 50% 45%; animation: slow-zoom 20s ease-out forwards; }
+.hero__photo::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(to left, rgba(15, 24, 20, .5), rgba(15, 24, 20, 0) 55%),
+    linear-gradient(to bottom, rgba(15, 24, 20, .56), rgba(15, 24, 20, .28) 30%, rgba(15, 24, 20, .06) 48%, rgba(15, 24, 20, .62) 66%, rgba(15, 24, 20, .86));
+}
+@keyframes slow-zoom { to { transform: scale(1.08); } }
+.hero__catch {
+  position: absolute; top: 88px; right: var(--gutter);
+  writing-mode: vertical-rl;
+  font-family: var(--font-heading); font-size: 27px; line-height: 1.7; letter-spacing: .1em;
+}
+.hero__catch span { display: block; }
+.hero__catch span + span { padding-top: 1.1em; }
+.upright-number { font-style: normal; display: inline-block; writing-mode: horizontal-tb; width: 1em; font-size: .68em; line-height: 1.2; letter-spacing: 0; margin-block: .1em .2em; }
+.upright-number b { display: block; width: 1.7em; margin-left: -.35em; font-weight: 500; text-align: center; }
+.hero__body { position: relative; padding-bottom: var(--sp-4); }
+.hero__name { font-size: clamp(56px, 18vw, 80px); line-height: 1; letter-spacing: .03em; margin-left: -.04em; }
+.hero__name span { display: block; }
+.hero__sub { margin-top: var(--sp-2); line-height: 1.7; }
+.hero__body .call-button { margin-top: var(--sp-3); width: 100%; }
+
+/* ---------- 選ばれる理由 ---------- */
+.reason__intro { display: grid; gap: var(--sp-4); }
+.reason__photo { margin-inline: calc(var(--gutter) * -1); }
+.reason__photo img { aspect-ratio: 3 / 2; object-fit: cover; }
+.reason__list { margin-top: var(--sp-5); border-bottom: 1px solid var(--line-on-light); }
+.reason__item { display: grid; grid-template-columns: 40px 1fr; gap: var(--sp-2) 0; padding-block: var(--sp-4); border-top: 1px solid var(--line-on-light); }
+.reason__number { font-family: var(--font-heading); font-size: 16px; line-height: 1; letter-spacing: .08em; color: var(--color-text-sub); padding-top: 8px; }
+.reason__fact { font-size: var(--fs-xl); line-height: 1.2; letter-spacing: .04em; }
+.reason__text { grid-column: 2; }
+
+/* ---------- 宿の紹介 ---------- */
+.stay { padding-top: 0; }
+.wide-photo { height: 72svh; min-height: 420px; max-height: 860px; object-fit: cover; object-position: 48% 70%; filter: var(--photo-tone) brightness(.84); }
+.stay__grid { display: grid; grid-template-columns: 1fr auto; gap: var(--sp-4) var(--sp-3); margin-top: var(--sp-5); }
+.stay__head { grid-column: 2; grid-row: 1; writing-mode: vertical-rl; }
+.stay__head .sub-label { margin: 0 0 0 var(--sp-2); }
+.stay__title { font-size: var(--fs-l); line-height: 1.6; letter-spacing: .1em; }
+.stay__title span { display: block; }
+.stay__title span + span { padding-top: 1em; }
+.stay__hall { grid-column: 1; grid-row: 1; margin-left: calc(var(--gutter) * -1); }
+.stay__hall img { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; }
+.stay__grid > * { min-width: 0; }
+.stay__text { grid-column: 1 / -1; }
+.stay__text p + p { margin-top: var(--sp-3); }
+.stay__shoji { grid-column: 1 / -1; }
+.stay__shoji img { aspect-ratio: 4 / 3; object-fit: cover; }
+.stay__shoji figcaption { margin-top: var(--sp-1); }
+
+/* ---------- 宿泊案内 ---------- */
+.guide__list { margin-top: var(--sp-4); border-bottom: 1px solid var(--line-on-light); }
+.guide__row { padding-block: var(--sp-3); border-top: 1px solid var(--line-on-light); }
+.guide__row dt { font-weight: 500; }
+.guide__value { font-family: var(--font-heading); font-size: var(--fs-xxl); line-height: 1.3; letter-spacing: .02em; }
+.guide__value small { font-size: var(--fs-m); letter-spacing: .06em; margin-left: .2em; }
+.guide__value a { font-size: var(--fs-xl); text-decoration-thickness: 1px; text-underline-offset: .22em; white-space: nowrap; }
+.guide__row p { color: var(--color-text-sub); }
+
+/* ---------- アクセス ---------- */
+.access__grid { display: grid; gap: var(--sp-4); }
+.access__address { font-style: normal; margin-top: var(--sp-4); border-bottom: 1px solid var(--line-on-dark); }
+.access__address div { padding-block: var(--sp-2); border-top: 1px solid var(--line-on-dark); }
+.access__address dt { font-size: 14px; color: var(--color-on-dark-sub); }
+.access__address a { display: inline-block; padding-block: 8px; text-underline-offset: .25em; }
+.map-link { display: inline-flex; align-items: center; min-height: 48px; margin-top: var(--sp-3); padding-inline: var(--sp-3); border: 1px solid rgba(255, 255, 255, .7); border-radius: var(--radius); text-decoration: none; }
+.map-link:hover { background: rgba(255, 255, 255, .12); }
+.access__map { margin-inline: calc(var(--gutter) * -1); background: #33423a; }
+.access__map iframe { display: block; width: 100%; height: 400px; border: 0; filter: saturate(.6); }
+
+/* ---------- よくある質問 ---------- */
+.faq__list { margin-top: var(--sp-4); border-bottom: 1px solid var(--line-on-light); }
+.faq__item { border-top: 1px solid var(--line-on-light); }
+.faq__question { font-size: var(--fs-m); letter-spacing: .04em; }
+.faq__button {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--sp-2);
+  width: 100%; min-height: 80px; padding: var(--sp-2) 0;
+  border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer;
+}
+.faq__mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq__mark::before, .faq__mark::after { content: ""; position: absolute; top: 50%; left: 0; width: 100%; height: 1px; background: currentColor; transition: transform .25s; }
+.faq__button[aria-expanded="false"] .faq__mark::after { transform: rotate(90deg); }
+.faq__answer { padding: 0 var(--sp-4) var(--sp-3) 0; }
+.faq__answer a { white-space: nowrap; text-underline-offset: .25em; display: inline-block; padding-block: 8px; }
+
+/* ---------- 最終CTA ---------- */
+.closing { position: relative; display: flex; align-items: flex-end; min-height: 100vh; min-height: 100svh; padding-block: var(--sp-6) var(--sp-5); overflow: hidden; background: #111a16; color: var(--color-on-dark); }
+.closing__photo { position: absolute; inset: 0; }
+.closing__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 52% 50%; background: #111a16; }
+.closing__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(17, 26, 22, .1) 40%, rgba(17, 26, 22, .82) 72%); }
+.closing__body { position: relative; }
+.closing__title { font-size: var(--fs-xl); }
+.closing__lead { margin-top: var(--sp-2); }
+.closing .call-button { width: 100%; min-height: 88px; margin-top: var(--sp-3); }
+
+/* ---------- フッター ---------- */
+.site-footer { background: var(--color-forest); color: var(--color-on-dark-sub); padding-block: var(--sp-5) var(--sp-4); font-size: 14px; }
+.site-footer__name { font-family: var(--font-heading); font-size: var(--fs-m); letter-spacing: .1em; color: var(--color-on-dark); margin-bottom: var(--sp-1); }
+.site-footer__tel { display: inline-block; padding-block: 10px; text-underline-offset: .25em; }
+.site-footer__notes { margin-top: var(--sp-3); padding-top: var(--sp-3); border-top: 1px solid var(--line-on-dark); font-size: var(--fs-note); overflow-wrap: anywhere; }
+
+/* ---------- スマホ固定バー ---------- */
+.call-bar {
+  position: fixed; inset: auto 0 0; z-index: 10;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--color-cta); color: #fff;
+  border-top: 1px solid rgba(255, 255, 255, .3);
+  transform: translateY(100%); visibility: hidden;
+  transition: transform .3s ease, visibility .3s;
+}
+.call-bar.is-visible { transform: none; visibility: visible; }
+.call-bar a { display: flex; align-items: center; justify-content: center; height: var(--bar-height); font-weight: 500; letter-spacing: .08em; text-decoration: none; }
+.call-bar a:focus-visible { outline-offset: -6px; }
+
+/* ---------- フェードイン ---------- */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease var(--delay, 0s), transform .6s ease var(--delay, 0s); }
+.js .fade.is-shown { opacity: 1; transform: none; }
+
+/* ---------- 768px以上 ---------- */
+@media (min-width: 768px) {
+  body { padding-bottom: 0; }
+  .call-bar { display: none; }
+  .section { padding-block: var(--sp-7); }
+  .site-header__inner { min-height: 80px; }
+  .hero__catch { top: 112px; font-size: 40px; }
+  .hero__name { font-size: clamp(80px, 11.2vw, 152px); }
+  .hero__name { white-space: nowrap; }
+  .hero__name span { display: inline; }
+  .hero__body { padding-bottom: 48px; }
+  .hero__body .call-button { width: auto; }
+  .reason__photo, .access__map { margin-inline: 0; }
+  .reason__item { grid-template-columns: 80px 5fr 6fr; align-items: baseline; padding-block: 48px; }
+  .reason__text { grid-column: 3; }
+  .reason__number { padding: 0; }
+  .stay { padding-top: 0; }
+  .wide-photo { height: 90svh; }
+  .stay__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) auto; grid-template-rows: auto 1fr; gap: var(--sp-5) var(--sp-4); margin-top: var(--sp-7); }
+  .stay__head { grid-column: 3; grid-row: 1 / 3; }
+  .stay__title { font-size: var(--fs-xl); }
+  .stay__hall { grid-row: 1 / 3; margin-left: 0; }
+  .stay__text { grid-column: 2; grid-row: 1; }
+  .stay__shoji { grid-column: 2; grid-row: 2; align-self: end; }
+  .guide__row { display: grid; grid-template-columns: 200px 1fr; align-items: baseline; padding-block: var(--sp-4); }
+  .guide__row p { margin-top: var(--sp-1); }
+  .access__map iframe { height: 520px; }
+  .closing { padding-block: var(--sp-7) var(--sp-6); }
+  .closing__title { font-size: var(--fs-xxl); }
+  .closing .call-button { width: auto; min-width: 440px; }
+  .closing .call-button__label { font-size: 20px; }
+  .closing .call-button__number { font-size: 24px; }
+  .site-footer__main { display: flex; justify-content: space-between; align-items: end; }
+}
+
+/* ---------- 1024px以上 ---------- */
+@media (min-width: 1024px) {
+  .hero__photo img { object-position: 50% 45%; }
+  .hero__catch { font-size: 40px; right: max(var(--gutter), calc((100% - var(--container)) / 2)); }
+  .hero__foot { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--sp-4); }
+  .reason__intro { grid-template-columns: 1fr 640px; align-items: end; }
+  .reason__fact { font-size: var(--fs-xxl); }
+  .stay__grid { column-gap: var(--sp-5); }
+  .guide__grid, .faq__grid { display: grid; grid-template-columns: 1fr 2fr; gap: var(--sp-5); }
+  .guide__list, .faq__list { margin-top: 0; }
+  .guide__row { grid-template-columns: 160px 1fr; }
+  .access__grid { grid-template-columns: 1fr 2fr; gap: var(--sp-5); align-items: end; }
+}
+
+/* 高さの低いスマホ */
+@media (max-width: 767px) and (max-height: 720px) {
+  .hero__catch { top: 76px; font-size: 24px; }
+  .hero__name { font-size: 56px; }
+  .hero__body { padding-bottom: var(--sp-3); }
+}
+/* 高さの低いノートPC */
+@media (min-width: 1024px) and (max-height: 740px) {
+  .hero__catch { top: 96px; font-size: 32px; }
+  .hero__name { font-size: clamp(80px, 9vw, 120px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .fade { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== ヘッダー ===== -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <p class="site-header__name">DEN Mashiko</p>
+    <a class="site-header__call" href="tel:09064903860">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== ファーストビュー ===== -->
+  <section class="hero" id="hero" aria-labelledby="hero-name">
+    <div class="hero__photo">
+      <img
+        src="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=60&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=60&amp;w=800&amp;auto=format&amp;fit=crop 800w,
+             https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=60&amp;w=1200&amp;auto=format&amp;fit=crop 1200w,
+             https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=60&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(orientation: portrait) 76svh, 100vw" width="1600" height="2133" loading="eager" fetchpriority="high"
+        alt="山あいの水田と、水面に映る山影。その奥に瓦屋根の民家が建つ里山の風景"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1761052877503-c76a2801ed5b?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+    </div>
+    <p class="hero__catch"><span>益子の一夜を、</span><span>築約<i class="upright-number"><b>100</b></i>年の家で。</span></p>
+    <div class="container hero__body">
+      <h1 class="hero__name" id="hero-name"><span>DEN</span> <span>Mashiko</span></h1>
+      <div class="hero__foot">
+        <p class="hero__sub"><span class="phrase">栃木県益子町、本沼の古民家宿。</span><br><span class="phrase">1人1泊16,000円、最大9名。</span></p>
+        <a class="call-button" href="tel:09064903860">
+          <span class="call-button__label">電話で予約・問い合わせる</span>
+          <span class="call-button__number">090-6490-3860</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 選ばれる理由 ===== -->
+  <section class="section section--light reason" aria-labelledby="reason-title">
+    <div class="container">
+      <div class="reason__intro">
+        <div class="fade">
+          <p class="sub-label" lang="en">Reason</p>
+          <h2 class="section-title" id="reason-title"><span class="phrase">家の古さも、</span><span class="phrase">値段も、</span><br><span class="phrase">はっきり言える宿。</span></h2>
+        </div>
+        <div class="reason__photo fade" style="--delay:.1s">
+          <img
+        src="https://images.unsplash.com/photo-1642306126238-f4162316d308?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1642306126238-f4162316d308?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w,
+             https://images.unsplash.com/photo-1642306126238-f4162316d308?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w,
+             https://images.unsplash.com/photo-1642306126238-f4162316d308?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(min-width: 1024px) 640px, 100vw" width="1600" height="1067" loading="lazy" decoding="async"
+        alt="瓦をのせた黒い板壁と、木の格子戸に日が差す古い民家の外観"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1714070704786-8137952f7b84?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+        </div>
+      </div>
+      <div class="reason__list">
+        <div class="reason__item fade">
+          <p class="reason__number">01</p>
+          <h3 class="reason__fact">築約100年</h3>
+          <p class="reason__text">見学する古民家ではなく、泊まれる古民家です。約100年を経た家で、夜を越し、朝を迎えられます。</p>
+        </div>
+        <div class="reason__item fade" style="--delay:.1s">
+          <p class="reason__number">02</p>
+          <h3 class="reason__fact">16,000円</h3>
+          <p class="reason__text">1人1泊の料金です。栃木県公式「とちぎの農泊」に明示されています。電話の前に、旅の予算を立てられます。</p>
+        </div>
+        <div class="reason__item fade" style="--delay:.2s">
+          <p class="reason__number">03</p>
+          <h3 class="reason__fact">最大9名</h3>
+          <p class="reason__text">親子3代でも、友人同士でも。9名までなら、同じ屋根の下で益子の夜を過ごせます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 宿の紹介 ===== -->
+  <section class="section section--dark stay" aria-labelledby="stay-title">
+    <img class="wide-photo"
+        src="https://images.unsplash.com/photo-1761052877503-c76a2801ed5b?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1761052877503-c76a2801ed5b?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w,
+             https://images.unsplash.com/photo-1761052877503-c76a2801ed5b?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w,
+             https://images.unsplash.com/photo-1761052877503-c76a2801ed5b?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(orientation: portrait) 96svh, 100vw" width="1600" height="1200" loading="lazy" decoding="async"
+        alt="杉山を背に、朝もやの中に建つ大きな屋根の古民家"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+    <div class="container stay__grid">
+      <div class="stay__head fade">
+        <p class="sub-label" lang="en">Stay</p>
+        <h2 class="stay__title" id="stay-title"><span>約<i class="upright-number"><b>100</b></i>年分の朝を、</span><span>知っている家。</span></h2>
+      </div>
+      <figure class="stay__hall fade" style="--delay:.1s">
+        <img
+        src="https://images.unsplash.com/photo-1714070704786-8137952f7b84?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1714070704786-8137952f7b84?q=80&amp;w=600&amp;auto=format&amp;fit=crop 600w,
+             https://images.unsplash.com/photo-1714070704786-8137952f7b84?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w,
+             https://images.unsplash.com/photo-1714070704786-8137952f7b84?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+        sizes="(min-width: 768px) 460px, 75vw" width="1200" height="1800" loading="lazy" decoding="async"
+        alt="木の格子戸と障子にはさまれ、奥へ続く板張りの廊下"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1642306126238-f4162316d308?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+      </figure>
+      <div class="stay__text fade">
+        <p><span class="phrase">DEN Mashikoがあるのは、</span><span class="phrase">益子町の本沼。</span><br><span class="phrase">里山の町の、</span><span class="phrase">集落に建つ古民家です。</span></p>
+        <p><span class="phrase">山の端が明るみ、</span><span class="phrase">田に光が届き、</span><span class="phrase">日が落ちる。</span><br><span class="phrase">予定を詰めずに、</span><span class="phrase">その移ろいを眺める。</span></p>
+        <p><span class="phrase">明日の朝は、</span><span class="phrase">あなたがこの家で</span><span class="phrase">迎える番です。</span></p>
+      </div>
+      <figure class="stay__shoji fade" style="--delay:.1s">
+        <img
+        src="https://images.unsplash.com/photo-1688047974819-a8a680ecc7f8?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1688047974819-a8a680ecc7f8?q=80&amp;w=600&amp;auto=format&amp;fit=crop 600w,
+             https://images.unsplash.com/photo-1688047974819-a8a680ecc7f8?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w,
+             https://images.unsplash.com/photo-1688047974819-a8a680ecc7f8?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+        sizes="(min-width: 768px) 420px, 100vw" width="1200" height="800" loading="lazy" decoding="async"
+        alt="障子に庭木の影が落ち、やわらかな光が透けている様子"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1642306126238-f4162316d308?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+        <figcaption class="photo-note">写真はすべてイメージで、実際の建物とは異なります。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 宿泊案内 ===== -->
+  <section class="section section--light guide" aria-labelledby="guide-title">
+    <div class="container guide__grid">
+      <div class="fade">
+        <p class="sub-label" lang="en">Guide</p>
+        <h2 class="section-title" id="guide-title"><span class="phrase">知りたいことから、</span><span class="phrase">先に。</span></h2>
+      </div>
+      <dl class="guide__list fade" style="--delay:.1s">
+        <div class="guide__row">
+          <dt>宿泊料金</dt>
+          <dd>
+            <span class="guide__value">16,000円<small>1人1泊</small></span>
+            <p>栃木県公式ページの掲載料金です。</p>
+          </dd>
+        </div>
+        <div class="guide__row">
+          <dt>定員</dt>
+          <dd><span class="guide__value">9名<small>まで</small></span></dd>
+        </div>
+        <div class="guide__row">
+          <dt>ご予約</dt>
+          <dd>
+            <span class="guide__value"><a href="tel:09064903860">090-6490-3860</a></span>
+            <p>泊まりたい日と人数をお知らせください。</p>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ===== アクセス ===== -->
+  <section class="section section--dark access" aria-labelledby="access-title">
+    <div class="container access__grid">
+      <div class="fade">
+        <p class="sub-label" lang="en">Access</p>
+        <h2 class="section-title" id="access-title"><span class="phrase">旅の行き先は、</span><span class="phrase">益子町の本沼。</span></h2>
+        <dl class="access__address">
+          <div><dt>所在地</dt><dd><span class="phrase">栃木県芳賀郡益子町</span><span class="phrase">大字本沼301-1</span></dd></div>
+          <div><dt>電話番号</dt><dd><a href="tel:09064903860">090-6490-3860</a></dd></div>
+        </dl>
+        <a class="map-link" href="https://maps.google.com/maps?q=%E6%A0%83%E6%9C%A8%E7%9C%8C%E8%8A%B3%E8%B3%80%E9%83%A1%E7%9B%8A%E5%AD%90%E7%94%BA%E5%A4%A7%E5%AD%97%E6%9C%AC%E6%B2%BC301-1" target="_blank" rel="noopener">Googleマップで道順を見る</a>
+      </div>
+      <div class="access__map">
+        <iframe src="https://maps.google.com/maps?q=栃木県芳賀郡益子町大字本沼301-1&amp;output=embed" title="DEN Mashiko（栃木県芳賀郡益子町大字本沼301-1）の地図" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== よくある質問 ===== -->
+  <section class="section section--light faq" aria-labelledby="faq-title">
+    <div class="container faq__grid">
+      <div class="fade">
+        <p class="sub-label" lang="en">Question</p>
+        <h2 class="section-title" id="faq-title"><span class="phrase">電話の前に、</span><span class="phrase">3つだけ。</span></h2>
+      </div>
+      <div class="faq__list fade" style="--delay:.1s">
+        <div class="faq__item">
+          <h3 class="faq__question"><button class="faq__button" type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればいいですか？<span class="faq__mark" aria-hidden="true"></span></button></h3>
+          <div class="faq__answer" id="faq-1"><p>電話で直接ご予約ください。番号は<a href="tel:09064903860">090-6490-3860</a>です。</p></div>
+        </div>
+        <div class="faq__item">
+          <h3 class="faq__question"><button class="faq__button" type="button" aria-expanded="true" aria-controls="faq-2">料金はいくらですか？<span class="faq__mark" aria-hidden="true"></span></button></h3>
+          <div class="faq__answer" id="faq-2"><p>1人1泊16,000円です。栃木県公式ページに、この金額で掲載されています。</p></div>
+        </div>
+        <div class="faq__item">
+          <h3 class="faq__question"><button class="faq__button" type="button" aria-expanded="true" aria-controls="faq-3">何名まで泊まれますか？<span class="faq__mark" aria-hidden="true"></span></button></h3>
+          <div class="faq__answer" id="faq-3"><p>最大9名です。ご家族でも、グループでもご利用いただけます。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 最終CTA ===== -->
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="closing__photo">
+      <img
+        src="https://images.unsplash.com/photo-1759310706740-e486ec5622c9?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1759310706740-e486ec5622c9?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w,
+             https://images.unsplash.com/photo-1759310706740-e486ec5622c9?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w,
+             https://images.unsplash.com/photo-1759310706740-e486ec5622c9?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(orientation: portrait) 150svh, 100vw" width="1600" height="1065" loading="lazy" decoding="async"
+        alt="灯りがともる暗い座敷から、開いた障子の向こうに庭を望む眺め"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1714070704786-8137952f7b84?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container closing__body fade">
+      <h2 class="closing__title" id="closing-title"><span class="phrase">益子の一夜を、</span><br><span class="phrase">築約100年の家で。</span></h2>
+      <p class="closing__lead">空いている日は、お電話でお尋ねください。</p>
+      <a class="call-button" href="tel:09064903860">
+        <span class="call-button__label">電話で予約・問い合わせる</span>
+        <span class="call-button__number">090-6490-3860</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== フッター ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__main">
+      <div>
+        <p class="site-footer__name">DEN Mashiko</p>
+        <p>栃木県芳賀郡益子町大字本沼301-1</p>
+        <a class="site-footer__tel" href="tel:09064903860">090-6490-3860</a>
+      </div>
+      <p>このサイトはDEN Mashikoの紹介ページです。</p>
+    </div>
+    <p class="site-footer__notes">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- ===== スマホ固定バー ===== -->
+<div class="call-bar" id="call-bar"><a href="tel:09064903860">電話する</a></div>
+
+<script>
+(function () {
+  // よくある質問の開閉（JavaScriptが動かない環境では全回答を表示したままにする）
+  document.querySelectorAll(".faq__button").forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute("aria-controls"));
+    function toggle(open) {
+      button.setAttribute("aria-expanded", String(open));
+      answer.hidden = !open;
+    }
+    toggle(false);
+    button.addEventListener("click", function () {
+      toggle(button.getAttribute("aria-expanded") !== "true");
+    });
+  });
+
+  var bar = document.getElementById("call-bar");
+  var fades = document.querySelectorAll(".fade");
+  if (!("IntersectionObserver" in window)) {
+    fades.forEach(function (el) { el.classList.add("is-shown"); });
+    bar.classList.add("is-visible");
+    return;
+  }
+
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle("is-visible", !entries[entries.length - 1].isIntersecting);
+  }).observe(document.getElementById("hero"));
+
+  // スクロールに合わせたフェードイン
+  var fadeObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-shown");
+      fadeObserver.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  fades.forEach(function (el) { fadeObserver.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
